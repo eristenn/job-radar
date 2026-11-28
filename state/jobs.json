@@ -171,17 +171,17 @@
   },
   "oracle:eihu:2619293": {
    "alerted": "2026-11-23T22:38+00:00",
+   "closed_on": "2026-11-28",
    "company": "SAIC",
    "first_seen": "2026-11-23T22:38+00:00",
    "key": "oracle:eihu:2619293",
    "location": "Remote Work, AZ, United States; United States",
-   "missed": 1,
    "posted": "2026-11-23",
    "sources": [
     "hackedrico-2027-cyber-jobs",
     "saic-cx"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "entry level",
     "remote",
@@ -1198,16 +1198,16 @@
   },
   "workday:elevancehealth:jr209189": {
    "alerted": "baseline",
+   "closed_on": "2026-11-28",
    "company": "Elevance Health",
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "workday:elevancehealth:jr209189",
    "location": "GA-ATLANTA, 740 W PEACHTREE ST NW",
-   "missed": 1,
    "posted": "2026-10-09",
    "sources": [
     "elevance-health-ant"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [],
    "tier": "stretch",
    "title": "Information Security Advisor",
@@ -2464,7 +2464,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1344,
+   "count": 1240,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
@@ -2472,7 +2472,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 79,
+   "count": 78,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
@@ -2695,7 +2695,7 @@
   },
   "mastercard-campus-campus": {
    "company": "Mastercard campus",
-   "count": 15,
+   "count": 14,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
@@ -2703,7 +2703,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 524,
+   "count": 522,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
@@ -2791,7 +2791,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3059,
+   "count": 3058,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
@@ -2847,7 +2847,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 411,
+   "count": 409,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
@@ -2855,7 +2855,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 72,
+   "count": 70,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
@@ -2879,7 +2879,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 117,
+   "count": 114,
    "failures": 0,
    "last_ok": "2026-11-28",
    "seeded": true,
