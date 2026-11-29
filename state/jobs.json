@@ -2464,7 +2464,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1242,
+   "count": 1246,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2472,7 +2472,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 74,
+   "count": 73,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2480,7 +2480,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 280,
+   "count": 282,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2567,7 +2567,7 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 18,
+   "count": 21,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2583,7 +2583,7 @@
   },
   "equifax-external": {
    "company": "Equifax",
-   "count": 62,
+   "count": 59,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2599,7 +2599,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 146,
+   "count": 145,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2631,7 +2631,7 @@
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 128,
+   "count": 121,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2639,7 +2639,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 674,
+   "count": 643,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2671,7 +2671,7 @@
   },
   "invesco-ivz": {
    "company": "Invesco",
-   "count": 50,
+   "count": 47,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2687,7 +2687,7 @@
   },
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
-   "count": 178,
+   "count": 177,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2695,7 +2695,7 @@
   },
   "mastercard-campus-campus": {
    "company": "Mastercard campus",
-   "count": 14,
+   "count": 7,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2703,7 +2703,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 522,
+   "count": 502,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2727,7 +2727,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 812,
+   "count": 811,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2735,7 +2735,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 655,
+   "count": 654,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2775,7 +2775,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 367,
+   "count": 363,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2823,7 +2823,7 @@
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
-   "count": 47,
+   "count": 44,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2847,7 +2847,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 408,
+   "count": 406,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2855,7 +2855,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 70,
+   "count": 58,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2871,7 +2871,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 303,
+   "count": 301,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2879,7 +2879,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 112,
+   "count": 100,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
