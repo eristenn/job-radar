@@ -2464,7 +2464,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1240,
+   "count": 1242,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2472,7 +2472,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 78,
+   "count": 74,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2480,7 +2480,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 340,
+   "count": 280,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2488,7 +2488,7 @@
   },
   "at-t-college-attcollege": {
    "company": "AT&T college",
-   "count": 8,
+   "count": 6,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2536,7 +2536,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 664,
+   "count": 660,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2567,7 +2567,7 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 19,
+   "count": 18,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2591,7 +2591,7 @@
   },
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
-   "count": 64,
+   "count": 63,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2599,7 +2599,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 149,
+   "count": 146,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2615,7 +2615,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 939,
+   "count": 940,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2735,7 +2735,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 657,
+   "count": 655,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2791,7 +2791,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3060,
+   "count": 3056,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2799,7 +2799,7 @@
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 23,
+   "count": 22,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2807,7 +2807,7 @@
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 23,
+   "count": 22,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2815,7 +2815,7 @@
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 337,
+   "count": 336,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2847,7 +2847,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 409,
+   "count": 408,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
@@ -2879,7 +2879,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 114,
+   "count": 112,
    "failures": 0,
    "last_ok": "2026-11-29",
    "seeded": true,
