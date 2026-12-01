@@ -199,6 +199,7 @@
    "first_seen": "2026-11-25T02:48+00:00",
    "key": "oracle:eihu:2619491",
    "location": "Remote Work, TX, United States",
+   "missed": 1,
    "posted": "2026-11-24",
    "sources": [
     "saic-cx"
@@ -274,17 +275,17 @@
   },
   "oracle:emje:22655": {
    "alerted": "2026-11-09T18:48+00:00",
+   "closed_on": "2026-12-01",
    "company": "Southern Company",
    "first_seen": "2026-11-09T18:48+00:00",
    "key": "oracle:emje:22655",
    "location": "Atlanta, GA, United States",
-   "missed": 1,
    "posted": "2026-11-09",
    "sources": [
     "southern-company-second-site-cx-1001",
     "southern-company-southerncompanyjobs"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [],
    "tier": "fit",
    "title": "Security Specialist (Pre-Hire Testing Required)",
@@ -331,6 +332,25 @@
    "title": "Infrastructure Security Analyst",
    "trusted": false,
    "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/22891",
+   "years": 2
+  },
+  "oracle:emje:22896": {
+   "alerted": "2026-12-01T04:16+00:00",
+   "company": "Southern Company",
+   "first_seen": "2026-12-01T04:16+00:00",
+   "key": "oracle:emje:22896",
+   "location": "Atlanta, GA, United States; Birmingham, AL, United States; Naperville, IL, United States; Gulfport, MS, United States",
+   "posted": "2026-11-23",
+   "sources": [
+    "southern-company-second-site-cx-1001",
+    "southern-company-southerncompanyjobs"
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "fit",
+   "title": "Linux Server Admin for Patching and Vulnerability Management",
+   "trusted": false,
+   "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/22896",
    "years": 2
   },
   "url:abnormal.ai/careers/jobs/8197230003": {
@@ -1272,16 +1292,16 @@
   },
   "workday:fiserv:r-10403476": {
    "alerted": "baseline",
+   "closed_on": "2026-12-01",
    "company": "Fiserv",
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "workday:fiserv:r-10403476",
    "location": "Berkeley Heights, New Jersey; Wilmington, Delaware; Columbus, Ohio; Alpharetta, Georgia",
-   "missed": 1,
    "posted": "2026-11-02",
    "sources": [
     "fiserv-ext"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [],
    "tier": "stretch",
    "title": "Fraud Risk Analyst",
@@ -1978,6 +1998,7 @@
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "workday:regions:r103725",
    "location": "Hoover, AL - Riverchase Operations Center (Birmingham, AL); Remote",
+   "missed": 1,
    "posted": "2026-06-24",
    "sources": [
     "regions-bank-regions-careers"
@@ -2072,7 +2093,6 @@
   },
   "workday:truist:r0121829": {
    "alerted": "2026-11-20T00:56+00:00",
-   "closed_on": "2026-11-24",
    "company": "Truist",
    "first_seen": "2026-11-20T00:56+00:00",
    "key": "workday:truist:r0121829",
@@ -2081,7 +2101,7 @@
    "sources": [
     "truist-careers"
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [
     "entry level"
    ],
@@ -2355,6 +2375,7 @@
   "workday:bah:r0254249": "2026-11-25",
   "workday:bah:r0254275": "2026-11-25",
   "workday:bah:r0254281": "2026-11-25",
+  "workday:bah:r0254451": "2026-12-01",
   "workday:ciena:r031817": "2026-11-03",
   "workday:cisco:2012314": "2026-11-03",
   "workday:cisco:2028059": "2026-11-23",
@@ -2467,33 +2488,33 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1239,
+   "count": 1250,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 71,
+   "count": 76,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 283,
+   "count": 296,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "at-t-college-attcollege": {
    "company": "AT&T college",
-   "count": 6,
+   "count": 7,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
@@ -2501,23 +2522,23 @@
    "company": "Avnet",
    "count": 25,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "bank-of-america-us-emplsv": {
    "company": "Bank of America",
-   "count": 327,
+   "count": 326,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 989,
+   "count": 976,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
@@ -2525,7 +2546,7 @@
    "company": "Carter's",
    "count": 13,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
@@ -2533,31 +2554,31 @@
    "company": "Ciena",
    "count": 27,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 632,
+   "count": 650,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "cox-enterprises-cox-external-career-site-1": {
    "company": "Cox Enterprises",
-   "count": 36,
+   "count": 33,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "crowdstrike-crowdstrikecareers": {
    "company": "CrowdStrike",
-   "count": 396,
+   "count": 402,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
@@ -2570,9 +2591,9 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 14,
+   "count": 19,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
@@ -2580,95 +2601,95 @@
    "company": "Equifax early careers",
    "count": 20,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "equifax-external": {
    "company": "Equifax",
-   "count": 58,
+   "count": 54,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
-   "count": 62,
+   "count": 63,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 126,
+   "count": 135,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "gdit-early-talent-gdit-earlytalent": {
    "company": "GDIT early talent",
-   "count": 11,
+   "count": 10,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 938,
+   "count": 939,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "genuine-parts-company-careers": {
    "company": "Genuine Parts Company",
-   "count": 307,
+   "count": 306,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 124,
+   "count": 125,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 643,
+   "count": 636,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 378,
+   "count": 376,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 370,
+   "count": 371,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "invesco-early-careers-ivzearlycareers": {
    "company": "Invesco early careers",
-   "count": 3,
+   "count": 2,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
@@ -2676,79 +2697,79 @@
    "company": "Invesco",
    "count": 48,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 919,
+   "count": 933,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
-   "count": 170,
+   "count": 177,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "mastercard-campus-campus": {
    "company": "Mastercard campus",
-   "count": 7,
+   "count": 4,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 503,
+   "count": 446,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 371,
+   "count": 361,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "ncr-voyix-ext-us": {
    "company": "NCR Voyix",
-   "count": 169,
+   "count": 166,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 814,
+   "count": 822,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 658,
+   "count": 664,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "pultegroup-pgi": {
    "company": "PulteGroup",
-   "count": 4,
+   "count": 5,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
@@ -2756,135 +2777,135 @@
    "company": "PwC entry level",
    "count": 13,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "regions-bank-regions-careers": {
    "company": "Regions Bank",
-   "count": 60,
+   "count": 62,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 498,
+   "count": 500,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 362,
+   "count": 368,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "sharecare-sharecare-careers": {
    "company": "Sharecare",
-   "count": 15,
+   "count": 14,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3011,
+   "count": 3013,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 21,
+   "count": 23,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 21,
+   "count": 23,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 334,
+   "count": 317,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
-   "count": 37,
+   "count": 39,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "the-home-depot-careerdepot": {
    "company": "The Home Depot",
-   "count": 290,
+   "count": 293,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "truist-careers": {
    "company": "Truist",
-   "count": 151,
+   "count": 152,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "ups-search": {
    "company": "UPS",
-   "count": 387,
+   "count": 404,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 44,
+   "count": 48,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "visa-early-careers-visa-early-careers": {
    "company": "Visa early careers",
-   "count": 60,
+   "count": 63,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 294,
+   "count": 297,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 80,
+   "count": 96,
    "failures": 0,
-   "last_ok": "2026-11-30",
+   "last_ok": "2026-12-01",
    "seeded": true,
    "warned": false
   }
