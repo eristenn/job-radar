@@ -2722,16 +2722,16 @@
   },
   "workday:regions:r103726": {
    "alerted": "baseline",
+   "closed_on": "2026-12-05",
    "company": "Regions Bank",
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "workday:regions:r103726",
    "location": "Hoover, AL - Riverchase Operations Center (Birmingham, AL); Remote",
-   "missed": 1,
    "posted": "2026-06-24",
    "sources": [
     "regions-bank-regions-careers"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "remote"
    ],
@@ -3227,7 +3227,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 93,
+   "count": 90,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3267,7 +3267,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 976,
+   "count": 984,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3291,7 +3291,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 698,
+   "count": 695,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3346,7 +3346,7 @@
   },
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
-   "count": 72,
+   "count": 69,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3354,7 +3354,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 150,
+   "count": 149,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3370,7 +3370,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 929,
+   "count": 935,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3394,7 +3394,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 643,
+   "count": 642,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3434,7 +3434,7 @@
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 927,
+   "count": 933,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3442,7 +3442,7 @@
   },
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
-   "count": 170,
+   "count": 169,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3458,7 +3458,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 415,
+   "count": 414,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3482,7 +3482,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 822,
+   "count": 823,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3522,7 +3522,7 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 497,
+   "count": 495,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3530,7 +3530,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 372,
+   "count": 371,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3546,7 +3546,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3005,
+   "count": 3013,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3554,7 +3554,7 @@
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 28,
+   "count": 25,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3562,7 +3562,7 @@
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 28,
+   "count": 25,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3578,7 +3578,7 @@
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
-   "count": 51,
+   "count": 45,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3594,7 +3594,7 @@
   },
   "truist-careers": {
    "company": "Truist",
-   "count": 145,
+   "count": 146,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3602,7 +3602,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 411,
+   "count": 403,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3610,7 +3610,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 57,
+   "count": 54,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
@@ -3634,7 +3634,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 158,
+   "count": 146,
    "failures": 0,
    "last_ok": "2026-12-05",
    "seeded": true,
