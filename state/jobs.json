@@ -3221,7 +3221,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1240,
+   "count": 1242,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3237,7 +3237,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 338,
+   "count": 332,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3293,7 +3293,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 693,
+   "count": 694,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3396,7 +3396,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 639,
+   "count": 638,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3412,7 +3412,7 @@
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 366,
+   "count": 365,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3436,7 +3436,7 @@
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 934,
+   "count": 932,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3484,7 +3484,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 824,
+   "count": 822,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3492,7 +3492,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 666,
+   "count": 668,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3524,7 +3524,7 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 494,
+   "count": 493,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3548,7 +3548,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3006,
+   "count": 3005,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
@@ -3604,7 +3604,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 403,
+   "count": 404,
    "failures": 0,
    "last_ok": "2026-12-06",
    "seeded": true,
