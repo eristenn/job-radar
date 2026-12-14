@@ -715,6 +715,7 @@
    "first_seen": "2026-12-08T20:33+00:00",
    "key": "url:boards.greenhouse.io/guidepointsecurity/jobs/6282580004",
    "location": "Remote (US)",
+   "missed": 1,
    "posted": "2026-12-08",
    "sources": [
     "hackedrico-2027-cyber-jobs"
@@ -3722,7 +3723,7 @@
   "accenture-accenturecareers": {
    "company": "Accenture",
    "count": 1253,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3732,23 +3733,23 @@
    "company": "American Express",
    "count": 81,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "at-t-attgeneral": {
    "company": "AT&T",
    "count": 345,
-   "failures": 5,
+   "failures": 6,
    "last_error": "POST https://att.wd1.myworkdayjobs.com/wday/cxs/att/ATTGeneral/jobs failed: HTTP 429",
    "last_ok": "2026-12-10",
    "seeded": true,
-   "warned": false
+   "warned": true
   },
   "at-t-college-attcollege": {
    "company": "AT&T college",
    "count": 6,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://att.wd1.myworkdayjobs.com/wday/cxs/att/attcollege/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3757,7 +3758,7 @@
   "avnet-external": {
    "company": "Avnet",
    "count": 23,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://avnet.wd1.myworkdayjobs.com/wday/cxs/avnet/external/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3766,7 +3767,7 @@
   "bank-of-america-us-emplsv": {
    "company": "Bank of America",
    "count": 341,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/us-emplsv/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3775,16 +3776,16 @@
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
    "count": 949,
-   "failures": 5,
+   "failures": 6,
    "last_error": "POST https://bah.wd1.myworkdayjobs.com/wday/cxs/bah/bah_jobs/jobs failed: HTTP 429",
    "last_ok": "2026-12-10",
    "seeded": true,
-   "warned": false
+   "warned": true
   },
   "carter-s-carterscareers": {
    "company": "Carter's",
    "count": 13,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://carters.wd1.myworkdayjobs.com/wday/cxs/carters/CartersCareers/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3793,7 +3794,7 @@
   "ciena-careers": {
    "company": "Ciena",
    "count": 24,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3802,7 +3803,7 @@
   "cisco-cisco-careers": {
    "company": "Cisco",
    "count": 705,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3811,7 +3812,7 @@
   "cox-enterprises-cox-external-career-site-1": {
    "company": "Cox Enterprises",
    "count": 43,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://cox.wd1.myworkdayjobs.com/wday/cxs/cox/Cox_External_Career_Site_1/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3820,7 +3821,7 @@
   "crowdstrike-crowdstrikecareers": {
    "company": "CrowdStrike",
    "count": 423,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3836,7 +3837,7 @@
   "elevance-health-ant": {
    "company": "Elevance Health",
    "count": 14,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/elevancehealth/ANT/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3845,7 +3846,7 @@
   "equifax-early-careers-ur-external": {
    "company": "Equifax early careers",
    "count": 20,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://equifax.wd5.myworkdayjobs.com/wday/cxs/equifax/UR_External/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3854,7 +3855,7 @@
   "equifax-external": {
    "company": "Equifax",
    "count": 55,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://equifax.wd5.myworkdayjobs.com/wday/cxs/equifax/external/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3863,7 +3864,7 @@
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
    "count": 64,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://rb.wd5.myworkdayjobs.com/wday/cxs/rb/FRS/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3872,7 +3873,7 @@
   "fiserv-ext": {
    "company": "Fiserv",
    "count": 169,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/ext/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3881,7 +3882,8 @@
   "gdit-early-talent-gdit-earlytalent": {
    "company": "GDIT early talent",
    "count": 19,
-   "failures": 0,
+   "failures": 1,
+   "last_error": "POST https://gdit.wd5.myworkdayjobs.com/wday/cxs/gdit/gdit_earlytalent/jobs failed: HTTP 429",
    "last_ok": "2026-12-13",
    "seeded": true,
    "warned": false
@@ -3889,7 +3891,7 @@
   "gdit-external-career-site": {
    "company": "GDIT",
    "count": 932,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://gdit.wd5.myworkdayjobs.com/wday/cxs/gdit/external_career_site/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3898,7 +3900,7 @@
   "genuine-parts-company-careers": {
    "company": "Genuine Parts Company",
    "count": 303,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://genpt.wd1.myworkdayjobs.com/wday/cxs/genpt/Careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3907,7 +3909,7 @@
   "global-payments-tsys": {
    "company": "Global Payments",
    "count": 130,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://tsys.wd1.myworkdayjobs.com/wday/cxs/tsys/tsys/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3916,32 +3918,32 @@
   "guidehouse-external": {
    "company": "Guidehouse",
    "count": 621,
-   "failures": 5,
+   "failures": 6,
    "last_error": "POST https://guidehouse.wd1.myworkdayjobs.com/wday/cxs/guidehouse/external/jobs failed: HTTP 429",
    "last_ok": "2026-12-10",
    "seeded": true,
-   "warned": false
+   "warned": true
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 300,
+   "count": 289,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 355,
+   "count": 357,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "invesco-early-careers-ivzearlycareers": {
    "company": "Invesco early careers",
    "count": 4,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZearlycareers/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3950,7 +3952,7 @@
   "invesco-ivz": {
    "company": "Invesco",
    "count": 56,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3959,7 +3961,7 @@
   "leidos-external": {
    "company": "Leidos",
    "count": 943,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -3968,16 +3970,16 @@
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
    "count": 179,
-   "failures": 5,
+   "failures": 6,
    "last_error": "POST https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/RiskSolutions/jobs failed: HTTP 429",
    "last_ok": "2026-12-10",
    "seeded": true,
-   "warned": false
+   "warned": true
   },
   "mastercard-campus-campus": {
    "company": "Mastercard campus",
    "count": 6,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -3986,25 +3988,25 @@
   "mastercard-corporatecareers": {
    "company": "Mastercard",
    "count": 424,
-   "failures": 5,
+   "failures": 6,
    "last_error": "POST https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs failed: HTTP 429",
    "last_ok": "2026-12-10",
    "seeded": true,
-   "warned": false
+   "warned": true
   },
   "mckesson-external-careers": {
    "company": "McKesson",
    "count": 411,
-   "failures": 5,
+   "failures": 6,
    "last_error": "POST https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/External_Careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-10",
    "seeded": true,
-   "warned": false
+   "warned": true
   },
   "ncr-voyix-ext-us": {
    "company": "NCR Voyix",
    "count": 166,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_us/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -4014,14 +4016,14 @@
    "company": "Oracle",
    "count": 786,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
    "count": 668,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -4030,7 +4032,7 @@
   "pultegroup-pgi": {
    "company": "PulteGroup",
    "count": 5,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://pultegroup.wd1.myworkdayjobs.com/wday/cxs/pultegroup/PGI/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -4039,16 +4041,15 @@
   "pwc-entry-level-us-entry-level-careers": {
    "company": "PwC entry level",
    "count": 20,
-   "failures": 3,
-   "last_error": "POST https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/US_Entry_Level_Careers/jobs failed: HTTP 429",
-   "last_ok": "2026-12-11",
+   "failures": 0,
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "regions-bank-regions-careers": {
    "company": "Regions Bank",
    "count": 68,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://regions.wd5.myworkdayjobs.com/wday/cxs/regions/regions_careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -4056,24 +4057,24 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 514,
+   "count": 517,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 360,
+   "count": 362,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "sharecare-sharecare-careers": {
    "company": "Sharecare",
    "count": 12,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://sharecare.wd1.myworkdayjobs.com/wday/cxs/sharecare/Sharecare_Careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -4081,41 +4082,41 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2951,
+   "count": 2955,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 27,
+   "count": 25,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 27,
+   "count": 25,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "t-mobile-external": {
    "company": "T-Mobile",
    "count": 326,
-   "failures": 5,
+   "failures": 6,
    "last_error": "POST https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs failed: HTTP 429",
    "last_ok": "2026-12-10",
    "seeded": true,
-   "warned": false
+   "warned": true
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
    "count": 50,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -4124,7 +4125,7 @@
   "the-home-depot-careerdepot": {
    "company": "The Home Depot",
    "count": 292,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/careerdepot/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -4133,7 +4134,7 @@
   "truist-careers": {
    "company": "Truist",
    "count": 155,
-   "failures": 3,
+   "failures": 4,
    "last_error": "POST https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-11",
    "seeded": true,
@@ -4142,7 +4143,7 @@
   "ups-search": {
    "company": "UPS",
    "count": 333,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://hcmportal.wd5.myworkdayjobs.com/wday/cxs/hcmportal/Search/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -4152,14 +4153,14 @@
    "company": "Verizon",
    "count": 55,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   },
   "visa-early-careers-visa-early-careers": {
    "company": "Visa early careers",
    "count": 58,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Early_Careers/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -4168,7 +4169,7 @@
   "visa-visa": {
    "company": "Visa",
    "count": 295,
-   "failures": 2,
+   "failures": 3,
    "last_error": "POST https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs failed: HTTP 429",
    "last_ok": "2026-12-12",
    "seeded": true,
@@ -4176,9 +4177,9 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 117,
+   "count": 106,
    "failures": 0,
-   "last_ok": "2026-12-13",
+   "last_ok": "2026-12-14",
    "seeded": true,
    "warned": false
   }
