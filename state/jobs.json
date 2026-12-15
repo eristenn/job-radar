@@ -238,16 +238,16 @@
   },
   "oracle:eihu:2619519": {
    "alerted": "2026-11-25T22:31+00:00",
+   "closed_on": "2026-12-15",
    "company": "SAIC",
    "first_seen": "2026-11-25T22:31+00:00",
    "key": "oracle:eihu:2619519",
    "location": "Remote Work, TN, United States",
-   "missed": 1,
    "posted": "2026-11-25",
    "sources": [
     "saic-cx"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "remote"
    ],
@@ -328,16 +328,16 @@
   },
   "oracle:eihu:2619851": {
    "alerted": "2026-12-08T20:33+00:00",
+   "closed_on": "2026-12-15",
    "company": "SAIC",
    "first_seen": "2026-12-08T20:33+00:00",
    "key": "oracle:eihu:2619851",
    "location": "Remote Work, TN, United States",
-   "missed": 1,
    "posted": "2026-12-08",
    "sources": [
     "saic-cx"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "remote"
    ],
@@ -795,6 +795,46 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003",
    "years": null
   },
+  "url:job-boards.greenhouse.io/atbayjobs/jobs/5657977003": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "At-Bay",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "url:job-boards.greenhouse.io/atbayjobs/jobs/5657977003",
+   "location": "Remote (US)",
+   "posted": "2026-12-15",
+   "sources": [
+    "hackedrico-2027-cyber-jobs"
+   ],
+   "status": "open",
+   "tags": [
+    "remote"
+   ],
+   "tier": "fit",
+   "title": "Cyber Analyst, Digital Forensics Incident Response",
+   "trusted": true,
+   "url": "https://job-boards.greenhouse.io/atbayjobs/jobs/5657977003",
+   "years": null
+  },
+  "url:job-boards.greenhouse.io/atbayjobs/jobs/5788012003": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "At-Bay",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "url:job-boards.greenhouse.io/atbayjobs/jobs/5788012003",
+   "location": "Remote (US)",
+   "posted": "2026-12-15",
+   "sources": [
+    "hackedrico-2027-cyber-jobs"
+   ],
+   "status": "open",
+   "tags": [
+    "remote"
+   ],
+   "tier": "fit",
+   "title": "Security Analyst, Managed Detection & Response",
+   "trusted": true,
+   "url": "https://job-boards.greenhouse.io/atbayjobs/jobs/5788012003",
+   "years": null
+  },
   "url:job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4364212009": {
    "alerted": "baseline",
    "closed_on": "2026-11-20",
@@ -1195,6 +1235,26 @@
    "title": "ServiceNow Security Vulnerability Response",
    "trusted": false,
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Manila/Application-Support-Engineer_ATCP-1567313-S449311",
+   "years": null
+  },
+  "workday:accenture:r00317006": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:accenture:r00317006",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "Cyber Security Consultant",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Jakarta/Cyber-Security-Consultant_R00317006",
    "years": null
   },
   "workday:accenture:r00335127": {
@@ -1604,6 +1664,66 @@
    "title": "CyberCX - Security Engineer",
    "trusted": false,
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Perth-50-Abernethy-Road/CyberCX---Security-Engineer_R00380567",
+   "years": null
+  },
+  "workday:accenture:r00381372": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:accenture:r00381372",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX EOI - Digital Forensics & Incident Response",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Melbourne-161-Collins-Street-Level-5/CyberCX-EOI---Digital-Forensics---Incident-Response_R00381372",
+   "years": null
+  },
+  "workday:accenture:r00381576": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:accenture:r00381576",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "EOI - Security Operations",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Sydney-International-House-3-Sussex-St/EOI---Security-Operations_R00381576",
+   "years": null
+  },
+  "workday:accenture:r00381577": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:accenture:r00381577",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX - Expression of Interest - Security Engineering and Infrastructure",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Sydney-International-House-3-Sussex-St/CyberCX---Expression-of-Interest---Security-Engineering-and-Infrastructure_R00381577",
    "years": null
   },
   "workday:att:r-121905-1": {
@@ -2213,6 +2333,26 @@
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-IL/Specialist--NG-Identity-Security--Remote-Ohio-Valley-_R31196",
    "years": null
   },
+  "workday:crowdstrike:r31349": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "CrowdStrike",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:crowdstrike:r31349",
+   "location": "USA - Remote",
+   "posted": "Posted Today",
+   "sources": [
+    "crowdstrike-crowdstrikecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "remote"
+   ],
+   "tier": "fit",
+   "title": "Cloud Incident Response Consultant (Remote)",
+   "trusted": false,
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Cloud-Incident-Response-Consultant--Remote-_R31349",
+   "years": null
+  },
   "workday:elevancehealth:jr209189": {
    "alerted": "baseline",
    "closed_on": "2026-11-28",
@@ -2230,6 +2370,26 @@
    "title": "Information Security Advisor",
    "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Information-Security-Advisor_JR209189",
    "years": 3
+  },
+  "workday:elevancehealth:jr215166": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "Elevance Health",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:elevancehealth:jr215166",
+   "location": "5 Locations",
+   "posted": "Posted Today",
+   "sources": [
+    "elevance-health-ant"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "Cybersecurity PCI Compliance Advisor",
+   "trusted": false,
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Cybersecurity-PCI-Compliance-Advisor_JR215166",
+   "years": null
   },
   "workday:equifax:j00170962": {
    "alerted": "baseline",
@@ -2274,6 +2434,7 @@
    "first_seen": "2026-11-17T20:55+00:00",
    "key": "workday:fiserv:r-10398799-1",
    "location": "Berkeley Heights, New Jersey; Coral Springs, Florida; Columbus, Ohio; Alpharetta, Georgia",
+   "missed": 1,
    "posted": "2026-11-17",
    "sources": [
     "fiserv-ext"
@@ -2507,6 +2668,26 @@
    "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/Any-Location--Remote/Static-Application-Security-Tester-Penetration-Tester_RQ232308",
    "years": 3
   },
+  "workday:gdit:rq233978": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "GDIT",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:gdit:rq233978",
+   "location": "Any Location / Remote",
+   "posted": "Posted Today",
+   "sources": [
+    "gdit-external-career-site"
+   ],
+   "status": "open",
+   "tags": [
+    "remote"
+   ],
+   "tier": "fit",
+   "title": "Cyber Threat Analyst",
+   "trusted": false,
+   "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/Any-Location--Remote/Cyber-Threat-Analyst_RQ233978",
+   "years": null
+  },
   "workday:ghr:26044736": {
    "alerted": "2026-12-05T02:05+00:00",
    "company": "Bank of America",
@@ -2529,16 +2710,16 @@
   },
   "workday:ghr:26045486": {
    "alerted": "2026-12-11T18:10+00:00",
+   "closed_on": "2026-12-15",
    "company": "Bank of America",
    "first_seen": "2026-12-11T18:10+00:00",
    "key": "workday:ghr:26045486",
    "location": "2 Locations",
-   "missed": 1,
    "posted": "Posted Today",
    "sources": [
     "bank-of-america-us-emplsv"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "check location"
    ],
@@ -3392,16 +3573,16 @@
   },
   "workday:sailpoint:r013786": {
    "alerted": "baseline",
+   "closed_on": "2026-12-15",
    "company": "SailPoint",
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "workday:sailpoint:r013786",
    "location": "Remote (US); United States",
-   "missed": 1,
    "posted": "2026-09-09",
    "sources": [
     "hackedrico-2027-cyber-jobs"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "entry level",
     "remote"
@@ -3488,6 +3669,24 @@
    "title": "Security Engineer- Cyber Security Third Party Incident Investigations Analyst",
    "trusted": false,
    "url": "https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA---303-Peachtree-Center-Avenue/Security-Engineer--Cyber-Security-Third-Party-Incident-Investigations-Analyst_R0122646",
+   "years": null
+  },
+  "workday:truist:r0122725": {
+   "alerted": "2026-12-15T17:03+00:00",
+   "company": "Truist",
+   "first_seen": "2026-12-15T17:03+00:00",
+   "key": "workday:truist:r0122725",
+   "location": "Atlanta, GA",
+   "posted": "Posted Today",
+   "sources": [
+    "truist-careers"
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "fit",
+   "title": "Security Engineer - CIRC",
+   "trusted": false,
+   "url": "https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA/Security-Engineer---CIRC_R0122725",
    "years": null
   },
   "workday:tsys:r0075514": {
@@ -3890,25 +4089,25 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1248,
+   "count": 1240,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 90,
+   "count": 87,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 338,
+   "count": 330,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -3916,7 +4115,7 @@
    "company": "AT&T college",
    "count": 7,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -3924,7 +4123,7 @@
    "company": "Avnet",
    "count": 22,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -3932,15 +4131,15 @@
    "company": "Bank of America",
    "count": 337,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 945,
+   "count": 944,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -3948,23 +4147,23 @@
    "company": "Carter's",
    "count": 12,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "ciena-careers": {
    "company": "Ciena",
-   "count": 25,
+   "count": 28,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 707,
+   "count": 709,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -3972,15 +4171,15 @@
    "company": "Cox Enterprises",
    "count": 39,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "crowdstrike-crowdstrikecareers": {
    "company": "CrowdStrike",
-   "count": 429,
+   "count": 423,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -3993,9 +4192,9 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 16,
+   "count": 17,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4003,87 +4202,87 @@
    "company": "Equifax early careers",
    "count": 20,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "equifax-external": {
    "company": "Equifax",
-   "count": 56,
+   "count": 61,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
-   "count": 64,
+   "count": 65,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 177,
+   "count": 182,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "gdit-early-talent-gdit-earlytalent": {
    "company": "GDIT early talent",
-   "count": 19,
+   "count": 20,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 937,
+   "count": 939,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "genuine-parts-company-careers": {
    "company": "Genuine Parts Company",
-   "count": 301,
+   "count": 304,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 142,
+   "count": 140,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 646,
+   "count": 647,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 291,
+   "count": 325,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 360,
+   "count": 359,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4091,79 +4290,79 @@
    "company": "Invesco early careers",
    "count": 3,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "invesco-ivz": {
    "company": "Invesco",
-   "count": 57,
+   "count": 59,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 935,
+   "count": 941,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
-   "count": 177,
+   "count": 176,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "mastercard-campus-campus": {
    "company": "Mastercard campus",
-   "count": 6,
+   "count": 7,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 414,
+   "count": 413,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 412,
+   "count": 408,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "ncr-voyix-ext-us": {
    "company": "NCR Voyix",
-   "count": 164,
+   "count": 163,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 792,
+   "count": 800,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 665,
+   "count": 671,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4171,7 +4370,7 @@
    "company": "PulteGroup",
    "count": 5,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4179,7 +4378,7 @@
    "company": "PwC entry level",
    "count": 20,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4187,23 +4386,23 @@
    "company": "Regions Bank",
    "count": 68,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 513,
+   "count": 507,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 355,
+   "count": 359,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4211,47 +4410,47 @@
    "company": "Sharecare",
    "count": 4,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2950,
+   "count": 2986,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 27,
+   "count": 23,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 27,
+   "count": 23,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 315,
+   "count": 310,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
-   "count": 46,
+   "count": 48,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4259,23 +4458,23 @@
    "company": "The Home Depot",
    "count": 291,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "truist-careers": {
    "company": "Truist",
-   "count": 160,
+   "count": 161,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "ups-search": {
    "company": "UPS",
-   "count": 322,
+   "count": 324,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
@@ -4283,31 +4482,31 @@
    "company": "Verizon",
    "count": 55,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "visa-early-careers-visa-early-careers": {
    "company": "Visa early careers",
-   "count": 62,
+   "count": 60,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 301,
+   "count": 302,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 118,
+   "count": 116,
    "failures": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "seeded": true,
    "warned": false
   }
