@@ -2027,6 +2027,26 @@
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Athens/Cybersecurity-Business-Analyst---PMO_R00382769",
    "years": null
   },
+  "workday:accenture:r00382841": {
+   "alerted": "2026-12-19T10:50+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-19T10:50+00:00",
+   "key": "workday:accenture:r00382841",
+   "location": "",
+   "posted": "Posted Yesterday",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "Cyber Crisis & Readiness Consultant",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Cyber-Crisis---Readiness-Consultant_R00382841",
+   "years": null
+  },
   "workday:att:r-121905-1": {
    "alerted": "baseline",
    "closed_on": "2026-11-13",
@@ -2387,16 +2407,16 @@
   },
   "workday:coke:r-147639": {
    "alerted": "baseline",
+   "closed_on": "2026-12-19",
    "company": "The Coca-Cola Company",
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "workday:coke:r-147639",
    "location": "US - GA - Atlanta",
-   "missed": 1,
    "posted": "2026-10-15",
    "sources": [
     "the-coca-cola-company-coca-cola-careers"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [],
    "tier": "stretch",
    "title": "Cybersecurity Auditor \u2013 Identity & Access Management",
@@ -4576,7 +4596,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1229,
+   "count": 1224,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4584,7 +4604,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 109,
+   "count": 106,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4624,7 +4644,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 948,
+   "count": 955,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4711,7 +4731,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 185,
+   "count": 183,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4727,7 +4747,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 952,
+   "count": 956,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4751,7 +4771,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 633,
+   "count": 634,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4767,7 +4787,7 @@
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 367,
+   "count": 366,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4791,7 +4811,7 @@
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 937,
+   "count": 927,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4871,7 +4891,7 @@
   },
   "regions-bank-regions-careers": {
    "company": "Regions Bank",
-   "count": 74,
+   "count": 73,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4903,7 +4923,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2967,
+   "count": 2962,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4927,7 +4947,7 @@
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 287,
+   "count": 286,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4959,7 +4979,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 293,
+   "count": 291,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4967,7 +4987,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 54,
+   "count": 53,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4983,7 +5003,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 315,
+   "count": 314,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4991,7 +5011,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 148,
+   "count": 143,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
