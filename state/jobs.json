@@ -4747,7 +4747,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 956,
+   "count": 954,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4851,7 +4851,7 @@
   },
   "ncr-voyix-ext-us": {
    "company": "NCR Voyix",
-   "count": 166,
+   "count": 167,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4899,7 +4899,7 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 505,
+   "count": 504,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4923,7 +4923,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2962,
+   "count": 2960,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4955,7 +4955,7 @@
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
-   "count": 45,
+   "count": 44,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
