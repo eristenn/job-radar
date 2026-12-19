@@ -4596,7 +4596,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1224,
+   "count": 1226,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4612,7 +4612,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 336,
+   "count": 335,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4731,7 +4731,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 183,
+   "count": 185,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4779,7 +4779,7 @@
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 338,
+   "count": 337,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4811,7 +4811,7 @@
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 927,
+   "count": 926,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4867,7 +4867,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 682,
+   "count": 680,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4923,7 +4923,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2962,
+   "count": 2961,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4947,7 +4947,7 @@
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 286,
+   "count": 288,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -5011,7 +5011,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 143,
+   "count": 144,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
