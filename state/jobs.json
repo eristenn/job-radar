@@ -2391,6 +2391,7 @@
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "workday:coke:r-147639",
    "location": "US - GA - Atlanta",
+   "missed": 1,
    "posted": "2026-10-15",
    "sources": [
     "the-coca-cola-company-coca-cola-careers"
@@ -4575,17 +4576,17 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1231,
+   "count": 1229,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 107,
+   "count": 109,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4593,7 +4594,7 @@
    "company": "AT&T",
    "count": 336,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4601,7 +4602,7 @@
    "company": "AT&T college",
    "count": 7,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4609,23 +4610,23 @@
    "company": "Avnet",
    "count": 24,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "bank-of-america-us-emplsv": {
    "company": "Bank of America",
-   "count": 344,
+   "count": 343,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 951,
+   "count": 948,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4633,7 +4634,7 @@
    "company": "Carter's",
    "count": 11,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4641,15 +4642,15 @@
    "company": "Ciena",
    "count": 31,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 702,
+   "count": 696,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4657,7 +4658,7 @@
    "company": "Cox Enterprises",
    "count": 36,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4665,7 +4666,7 @@
    "company": "CrowdStrike",
    "count": 421,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4678,9 +4679,9 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 15,
+   "count": 14,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4688,7 +4689,7 @@
    "company": "Equifax early careers",
    "count": 20,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4696,23 +4697,23 @@
    "company": "Equifax",
    "count": 64,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
-   "count": 61,
+   "count": 60,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 188,
+   "count": 185,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4720,15 +4721,15 @@
    "company": "GDIT early talent",
    "count": 15,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 935,
+   "count": 952,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4736,7 +4737,7 @@
    "company": "Genuine Parts Company",
    "count": 304,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4744,7 +4745,7 @@
    "company": "Global Payments",
    "count": 118,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4752,7 +4753,7 @@
    "company": "Guidehouse",
    "count": 633,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4760,31 +4761,31 @@
    "company": "2027 cyber jobs list",
    "count": 338,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 368,
+   "count": 367,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "invesco-early-careers-ivzearlycareers": {
    "company": "Invesco early careers",
-   "count": 3,
+   "count": 4,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "invesco-ivz": {
    "company": "Invesco",
-   "count": 59,
+   "count": 60,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4792,7 +4793,7 @@
    "company": "Leidos",
    "count": 937,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4800,7 +4801,7 @@
    "company": "LexisNexis Risk Solutions",
    "count": 174,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4808,7 +4809,7 @@
    "company": "Mastercard campus",
    "count": 10,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4816,15 +4817,15 @@
    "company": "Mastercard",
    "count": 417,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 393,
+   "count": 394,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4832,15 +4833,15 @@
    "company": "NCR Voyix",
    "count": 166,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 762,
+   "count": 763,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4848,7 +4849,7 @@
    "company": "Palo Alto Networks",
    "count": 682,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4856,7 +4857,7 @@
    "company": "PulteGroup",
    "count": 4,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4864,7 +4865,7 @@
    "company": "PwC entry level",
    "count": 20,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4872,23 +4873,23 @@
    "company": "Regions Bank",
    "count": 74,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 507,
+   "count": 506,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 339,
+   "count": 336,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4896,47 +4897,47 @@
    "company": "Sharecare",
    "count": 1,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2954,
+   "count": 2967,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 28,
+   "count": 27,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 28,
+   "count": 27,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 286,
+   "count": 287,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
-   "count": 50,
+   "count": 45,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4944,7 +4945,7 @@
    "company": "The Home Depot",
    "count": 296,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4952,23 +4953,23 @@
    "company": "Truist",
    "count": 163,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "ups-search": {
    "company": "UPS",
-   "count": 295,
+   "count": 293,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 57,
+   "count": 54,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4976,7 +4977,7 @@
    "company": "Visa early careers",
    "count": 54,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
@@ -4984,15 +4985,15 @@
    "company": "Visa",
    "count": 315,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 152,
+   "count": 148,
    "failures": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "seeded": true,
    "warned": false
   }
