@@ -4604,7 +4604,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 106,
+   "count": 105,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4636,7 +4636,7 @@
   },
   "bank-of-america-us-emplsv": {
    "company": "Bank of America",
-   "count": 343,
+   "count": 342,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4668,7 +4668,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 696,
+   "count": 695,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4835,7 +4835,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 417,
+   "count": 416,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4899,7 +4899,7 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 506,
+   "count": 505,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4923,7 +4923,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2961,
+   "count": 2962,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
@@ -4947,7 +4947,7 @@
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 288,
+   "count": 289,
    "failures": 0,
    "last_ok": "2026-12-19",
    "seeded": true,
