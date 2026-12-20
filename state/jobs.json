@@ -535,6 +535,7 @@
    "first_seen": "2026-11-07T08:47+00:00",
    "key": "url:abnormal.ai/careers/jobs/8197230003",
    "location": "Remote (US)",
+   "missed": 1,
    "posted": "2026-11-07",
    "sources": [
     "hackedrico-2027-cyber-jobs"
@@ -616,6 +617,7 @@
    "first_seen": "2026-11-16T02:06+00:00",
    "key": "url:boards.greenhouse.io/guidepointsecurity/jobs/6208024004",
    "location": "Remote (US)",
+   "missed": 1,
    "posted": "2026-11-16",
    "sources": [
     "hackedrico-2027-cyber-jobs"
@@ -782,6 +784,7 @@
    "first_seen": "2026-11-03T22:36+00:00",
    "key": "url:instacart.careers/job",
    "location": "Remote (US)",
+   "missed": 1,
    "posted": "2026-07-22",
    "sources": [
     "hackedrico-2027-cyber-jobs",
@@ -4252,6 +4255,7 @@
   "oracle:ibqbjb:161437": "2026-11-03",
   "url:job-boards.greenhouse.io/huntress/jobs/8224017003": "2026-12-16",
   "url:job-boards.greenhouse.io/knowbe4/jobs/8700231002": "2026-11-03",
+  "url:jobs.ashbyhq.com/abnormal.ai/8338ecba-e2ed-4929-bafd-a5b425960be0": "2026-12-20",
   "url:jobs.ashbyhq.com/human/2ef78102-b19a-440b-8876-3bbc52c7f216": "2026-11-16",
   "url:jobs.lever.co/coalfire/20c11af4-9b77-4865-97c9-641de598a4b7": "2026-11-16",
   "url:microsoft.eightfold.ai/careers/job/1970393557001498": "2026-11-03",
@@ -4596,7 +4600,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1228,
+   "count": 1227,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4612,7 +4616,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 326,
+   "count": 324,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4676,7 +4680,7 @@
   },
   "cox-enterprises-cox-external-career-site-1": {
    "company": "Cox Enterprises",
-   "count": 36,
+   "count": 37,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4747,7 +4751,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 960,
+   "count": 957,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4779,7 +4783,7 @@
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 337,
+   "count": 418,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4843,7 +4847,7 @@
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 394,
+   "count": 395,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4867,7 +4871,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 680,
+   "count": 679,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4923,7 +4927,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2954,
+   "count": 2952,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -5011,7 +5015,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 140,
+   "count": 141,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
