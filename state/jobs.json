@@ -4596,7 +4596,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1229,
+   "count": 1228,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4604,7 +4604,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 105,
+   "count": 104,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4612,7 +4612,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 327,
+   "count": 326,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4628,7 +4628,7 @@
   },
   "avnet-external": {
    "company": "Avnet",
-   "count": 24,
+   "count": 23,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4715,7 +4715,7 @@
   },
   "equifax-external": {
    "company": "Equifax",
-   "count": 64,
+   "count": 63,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4731,7 +4731,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 188,
+   "count": 181,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4747,7 +4747,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 962,
+   "count": 960,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4763,7 +4763,7 @@
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 118,
+   "count": 116,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4771,7 +4771,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 634,
+   "count": 633,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4811,7 +4811,7 @@
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 926,
+   "count": 925,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4835,7 +4835,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 417,
+   "count": 415,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4859,7 +4859,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 768,
+   "count": 769,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4867,7 +4867,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 679,
+   "count": 680,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4907,7 +4907,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 336,
+   "count": 334,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4923,7 +4923,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2953,
+   "count": 2954,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4963,7 +4963,7 @@
   },
   "the-home-depot-careerdepot": {
    "company": "The Home Depot",
-   "count": 296,
+   "count": 297,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4979,7 +4979,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 288,
+   "count": 287,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -4987,7 +4987,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 51,
+   "count": 50,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
@@ -5011,7 +5011,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 142,
+   "count": 140,
    "failures": 0,
    "last_ok": "2026-12-20",
    "seeded": true,
