@@ -1241,6 +1241,26 @@
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mexico-City/Oracle-Fusion-Security-Consultant_14971535",
    "years": null
   },
+  "workday:accenture:14995390": {
+   "alerted": "2026-12-21T07:55+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-21T07:55+00:00",
+   "key": "workday:accenture:14995390",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "SOC Analyst L2",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bangkok/SOC-Analyst-L2_14995390",
+   "years": null
+  },
   "workday:accenture:14996091": {
    "alerted": "2026-12-12T09:41+00:00",
    "company": "Accenture",
@@ -1750,6 +1770,66 @@
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Philadelphia-2001-Market-St-Corp/DevSecOps-Application-Security-Consultant_R00381285",
    "years": null
   },
+  "workday:accenture:r00381344": {
+   "alerted": "2026-12-21T07:55+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-21T07:55+00:00",
+   "key": "workday:accenture:r00381344",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX Expression of Interest - Security Architecture",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Melbourne-161-Collins-Street-Level-5/CyberCX-Expression-of-Interest---Security-Architecture_R00381344",
+   "years": null
+  },
+  "workday:accenture:r00381345": {
+   "alerted": "2026-12-21T07:55+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-21T07:55+00:00",
+   "key": "workday:accenture:r00381345",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX - Expression of Interest - Engineering & Infrastructure",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Sydney-International-House-3-Sussex-St/CyberCX---Expression-of-Interest---Engineering---Infrastructure_R00381345",
+   "years": null
+  },
+  "workday:accenture:r00381348": {
+   "alerted": "2026-12-21T07:55+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-21T07:55+00:00",
+   "key": "workday:accenture:r00381348",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX Expression of Interest - AI & Automation",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Melbourne-161-Collins-Street-Level-5/CyberCX-Expression-of-Interest---AI---Automation_R00381348",
+   "years": null
+  },
   "workday:accenture:r00381372": {
    "alerted": "2026-12-15T17:03+00:00",
    "company": "Accenture",
@@ -2076,6 +2156,7 @@
    "first_seen": "2026-12-14T23:32+00:00",
    "key": "workday:att:r-131690",
    "location": "2 Locations",
+   "missed": 1,
    "posted": "Posted Today",
    "sources": [
     "at-t-attgeneral"
@@ -4478,6 +4559,7 @@
   "workday:cisco:2030261": "2026-11-17",
   "workday:cisco:2030711": "2026-11-04",
   "workday:cisco:2032659": "2026-12-12",
+  "workday:cisco:2033288": "2026-12-21",
   "workday:coke:r-147836": "2026-11-03",
   "workday:crowdstrike:r29367": "2026-11-03",
   "workday:crowdstrike:r29568": "2026-11-05",
@@ -4600,7 +4682,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1227,
+   "count": 1228,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4616,7 +4698,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 324,
+   "count": 323,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4632,7 +4714,7 @@
   },
   "avnet-external": {
    "company": "Avnet",
-   "count": 23,
+   "count": 22,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4648,7 +4730,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 950,
+   "count": 952,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4672,7 +4754,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 695,
+   "count": 690,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4703,7 +4785,7 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 14,
+   "count": 12,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4719,7 +4801,7 @@
   },
   "equifax-external": {
    "company": "Equifax",
-   "count": 63,
+   "count": 65,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4735,7 +4817,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 181,
+   "count": 177,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4751,7 +4833,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 957,
+   "count": 958,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4767,7 +4849,7 @@
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 116,
+   "count": 115,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4775,7 +4857,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 633,
+   "count": 632,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4791,7 +4873,7 @@
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 365,
+   "count": 364,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4807,7 +4889,7 @@
   },
   "invesco-ivz": {
    "company": "Invesco",
-   "count": 60,
+   "count": 61,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4839,7 +4921,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 415,
+   "count": 414,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4847,7 +4929,7 @@
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 395,
+   "count": 393,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4863,7 +4945,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 769,
+   "count": 765,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4895,7 +4977,7 @@
   },
   "regions-bank-regions-careers": {
    "company": "Regions Bank",
-   "count": 72,
+   "count": 74,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4903,7 +4985,7 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 504,
+   "count": 503,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4927,7 +5009,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2954,
+   "count": 2949,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4951,7 +5033,7 @@
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 289,
+   "count": 288,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4959,7 +5041,7 @@
   },
   "the-coca-cola-company-coca-cola-careers": {
    "company": "The Coca-Cola Company",
-   "count": 43,
+   "count": 41,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4983,7 +5065,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 287,
+   "count": 281,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -4991,7 +5073,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 50,
+   "count": 47,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -5007,7 +5089,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 314,
+   "count": 311,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
@@ -5015,7 +5097,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 141,
+   "count": 124,
    "failures": 0,
    "last_ok": "2026-12-21",
    "seeded": true,
