@@ -1870,6 +1870,26 @@
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Melbourne-161-Collins-Street-Level-5/CyberCX-EOI---Digital-Forensics---Incident-Response_R00381372",
    "years": null
   },
+  "workday:accenture:r00381380": {
+   "alerted": "2026-12-22T07:03+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-22T07:03+00:00",
+   "key": "workday:accenture:r00381380",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX - Expression of Interest - Cloud Security & Solutions",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Melbourne-161-Collins-Street-Level-5/CyberCX---Expression-of-Interest---Cloud-Security---Solutions_R00381380",
+   "years": null
+  },
   "workday:accenture:r00381576": {
    "alerted": "2026-12-15T17:03+00:00",
    "company": "Accenture",
@@ -2148,6 +2168,46 @@
    "title": "Cyber Crisis & Readiness Consultant",
    "trusted": false,
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Cyber-Crisis---Readiness-Consultant_R00382841",
+   "years": null
+  },
+  "workday:accenture:r00383140": {
+   "alerted": "2026-12-22T07:03+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-22T07:03+00:00",
+   "key": "workday:accenture:r00383140",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX - Security Analyst",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Wellington/CyberCX---Security-Analyst_R00383140",
+   "years": null
+  },
+  "workday:accenture:r00383143": {
+   "alerted": "2026-12-22T07:03+00:00",
+   "company": "Accenture",
+   "first_seen": "2026-12-22T07:03+00:00",
+   "key": "workday:accenture:r00383143",
+   "location": "",
+   "posted": "Posted Today",
+   "sources": [
+    "accenture-accenturecareers"
+   ],
+   "status": "open",
+   "tags": [
+    "check location"
+   ],
+   "tier": "fit",
+   "title": "CyberCX - Security Analyst",
+   "trusted": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Auckland-131-Queen/CyberCX---Security-Analyst_R00383143",
    "years": null
   },
   "workday:accenture:r00383333": {
@@ -4744,7 +4804,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1212,
+   "count": 1213,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4752,7 +4812,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 104,
+   "count": 100,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4760,7 +4820,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 320,
+   "count": 319,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4776,7 +4836,7 @@
   },
   "avnet-external": {
    "company": "Avnet",
-   "count": 22,
+   "count": 21,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4784,7 +4844,7 @@
   },
   "bank-of-america-us-emplsv": {
    "company": "Bank of America",
-   "count": 340,
+   "count": 339,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4792,7 +4852,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 944,
+   "count": 943,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4816,7 +4876,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 697,
+   "count": 690,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4832,7 +4892,7 @@
   },
   "crowdstrike-crowdstrikecareers": {
    "company": "CrowdStrike",
-   "count": 425,
+   "count": 424,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4879,7 +4939,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 182,
+   "count": 180,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4887,7 +4947,7 @@
   },
   "gdit-early-talent-gdit-earlytalent": {
    "company": "GDIT early talent",
-   "count": 11,
+   "count": 10,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4911,7 +4971,7 @@
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 118,
+   "count": 117,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4919,7 +4979,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 625,
+   "count": 627,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4927,7 +4987,7 @@
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 417,
+   "count": 420,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4935,7 +4995,7 @@
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 363,
+   "count": 362,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4959,7 +5019,7 @@
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 923,
+   "count": 924,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4967,7 +5027,7 @@
   },
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
-   "count": 172,
+   "count": 173,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4983,7 +5043,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 415,
+   "count": 416,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -4991,7 +5051,7 @@
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 390,
+   "count": 389,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5007,7 +5067,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 761,
+   "count": 762,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5055,7 +5115,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 324,
+   "count": 321,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5071,7 +5131,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 2952,
+   "count": 2954,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5079,7 +5139,7 @@
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 27,
+   "count": 23,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5087,7 +5147,7 @@
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 27,
+   "count": 23,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5111,7 +5171,7 @@
   },
   "the-home-depot-careerdepot": {
    "company": "The Home Depot",
-   "count": 285,
+   "count": 283,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5127,7 +5187,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 297,
+   "count": 288,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5135,7 +5195,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 50,
+   "count": 49,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5151,7 +5211,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 311,
+   "count": 312,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
@@ -5159,7 +5219,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 143,
+   "count": 135,
    "failures": 0,
    "last_ok": "2026-12-22",
    "seeded": true,
