@@ -2375,16 +2375,16 @@
   },
   "workday:att:r-131690": {
    "alerted": "2026-12-14T23:32+00:00",
+   "closed_on": "2026-12-26",
    "company": "AT&T",
    "first_seen": "2026-12-14T23:32+00:00",
    "key": "workday:att:r-131690",
    "location": "2 Locations",
-   "missed": 1,
    "posted": "Posted Today",
    "sources": [
     "at-t-attgeneral"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "check location"
    ],
@@ -4381,16 +4381,16 @@
   },
   "workday:rb:r-0000033997-1": {
    "alerted": "2026-12-04T10:15+00:00",
+   "closed_on": "2026-12-26",
    "company": "Federal Reserve System",
    "first_seen": "2026-12-04T10:15+00:00",
    "key": "workday:rb:r-0000033997-1",
    "location": "2 Locations",
-   "missed": 1,
    "posted": "Posted Yesterday",
    "sources": [
     "federal-reserve-system-frs"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "check location"
    ],
@@ -4608,16 +4608,16 @@
   },
   "workday:truist:r0121829": {
    "alerted": "2026-11-20T00:56+00:00",
+   "closed_on": "2026-12-26",
    "company": "Truist",
    "first_seen": "2026-11-20T00:56+00:00",
    "key": "workday:truist:r0121829",
    "location": "Charlotte, NC; Greensboro, NC; Atlanta, GA; Raleigh, NC",
-   "missed": 1,
    "posted": "2026-11-19",
    "sources": [
     "truist-careers"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "entry level"
    ],
@@ -5123,7 +5123,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 90,
+   "count": 89,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5290,7 +5290,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 645,
+   "count": 644,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5426,7 +5426,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 297,
+   "count": 296,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5442,7 +5442,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3137,
+   "count": 3265,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5530,7 +5530,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 129,
+   "count": 127,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
