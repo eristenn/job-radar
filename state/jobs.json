@@ -220,6 +220,7 @@
    "first_seen": "2026-11-25T02:48+00:00",
    "key": "oracle:eihu:2619491",
    "location": "Remote Work, TX, United States",
+   "missed": 1,
    "posted": "2026-11-24",
    "sources": [
     "saic-cx"
@@ -5115,7 +5116,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1222,
+   "count": 1224,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5187,7 +5188,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 665,
+   "count": 664,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5298,7 +5299,7 @@
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 486,
+   "count": 488,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5354,7 +5355,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 409,
+   "count": 408,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5378,7 +5379,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 767,
+   "count": 766,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5418,7 +5419,7 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 491,
+   "count": 490,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
@@ -5442,7 +5443,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3265,
+   "count": 3272,
    "failures": 0,
    "last_ok": "2026-12-26",
    "seeded": true,
