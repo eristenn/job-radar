@@ -5125,7 +5125,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 87,
+   "count": 84,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5133,7 +5133,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 305,
+   "count": 306,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5165,7 +5165,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 949,
+   "count": 953,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5252,7 +5252,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 145,
+   "count": 141,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5284,7 +5284,7 @@
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 107,
+   "count": 105,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5292,7 +5292,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 642,
+   "count": 643,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5308,7 +5308,7 @@
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 374,
+   "count": 346,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5340,7 +5340,7 @@
   },
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
-   "count": 153,
+   "count": 151,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5356,7 +5356,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 405,
+   "count": 404,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5380,7 +5380,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 765,
+   "count": 766,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5388,7 +5388,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 677,
+   "count": 676,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5404,7 +5404,7 @@
   },
   "pwc-entry-level-us-entry-level-careers": {
    "company": "PwC entry level",
-   "count": 20,
+   "count": 21,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5412,7 +5412,7 @@
   },
   "regions-bank-regions-careers": {
    "company": "Regions Bank",
-   "count": 65,
+   "count": 64,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5428,7 +5428,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 295,
+   "count": 293,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5444,7 +5444,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3298,
+   "count": 3297,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5452,7 +5452,7 @@
   },
   "southern-company-second-site-cx-1001": {
    "company": "Southern Company (second site)",
-   "count": 20,
+   "count": 18,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5460,7 +5460,7 @@
   },
   "southern-company-southerncompanyjobs": {
    "company": "Southern Company",
-   "count": 20,
+   "count": 18,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5468,7 +5468,7 @@
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 287,
+   "count": 288,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5500,7 +5500,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 267,
+   "count": 259,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5516,7 +5516,7 @@
   },
   "visa-early-careers-visa-early-careers": {
    "company": "Visa early careers",
-   "count": 56,
+   "count": 55,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5524,7 +5524,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 303,
+   "count": 307,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
@@ -5532,7 +5532,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 121,
+   "count": 112,
    "failures": 0,
    "last_ok": "2026-12-28",
    "seeded": true,
