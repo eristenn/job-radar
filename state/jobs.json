@@ -2,16 +2,16 @@
  "jobs": {
   "oracle:ebqb:14747": {
    "alerted": "2026-11-12T22:51+00:00",
+   "closed_on": "2026-12-30",
    "company": "BDO",
    "first_seen": "2026-11-12T22:51+00:00",
    "key": "oracle:ebqb:14747",
    "location": "Chicago, IL; Atlanta, GA; Dallas, TX; Houston, TX; McLean, VA; Minneapolis, MN; New York, NY; Washington, DC; Pittsburgh, PA; Nashville, TN",
-   "missed": 1,
    "posted": "2026-11-12",
    "sources": [
     "hackedrico-2027-cyber-jobs"
    ],
-   "status": "open",
+   "status": "closed",
    "tags": [
     "entry level"
    ],
@@ -5180,7 +5180,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1218,
+   "count": 1220,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5188,7 +5188,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 84,
+   "count": 83,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5196,7 +5196,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 315,
+   "count": 317,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5228,7 +5228,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 952,
+   "count": 951,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5252,7 +5252,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 657,
+   "count": 658,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5268,7 +5268,7 @@
   },
   "crowdstrike-crowdstrikecareers": {
    "company": "CrowdStrike",
-   "count": 434,
+   "count": 444,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5315,7 +5315,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 150,
+   "count": 145,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5331,7 +5331,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 924,
+   "count": 926,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5355,7 +5355,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 647,
+   "count": 646,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5363,7 +5363,7 @@
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 478,
+   "count": 479,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5371,7 +5371,7 @@
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 340,
+   "count": 341,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5395,7 +5395,7 @@
   },
   "leidos-external": {
    "company": "Leidos",
-   "count": 933,
+   "count": 934,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5427,7 +5427,7 @@
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 387,
+   "count": 386,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5443,7 +5443,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 764,
+   "count": 765,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5451,7 +5451,7 @@
   },
   "palo-alto-networks-panwexternalcareers": {
    "company": "Palo Alto Networks",
-   "count": 678,
+   "count": 679,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5491,7 +5491,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 290,
+   "count": 287,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5507,7 +5507,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3314,
+   "count": 3303,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5531,7 +5531,7 @@
   },
   "t-mobile-external": {
    "company": "T-Mobile",
-   "count": 275,
+   "count": 274,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5563,7 +5563,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 290,
+   "count": 285,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5587,7 +5587,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 305,
+   "count": 303,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
@@ -5595,7 +5595,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 124,
+   "count": 119,
    "failures": 0,
    "last_ok": "2026-12-30",
    "seeded": true,
