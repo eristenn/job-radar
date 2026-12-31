@@ -3245,6 +3245,7 @@
    "first_seen": "2026-12-15T17:03+00:00",
    "key": "workday:elevancehealth:jr215166",
    "location": "5 Locations",
+   "missed": 1,
    "posted": "Posted Today",
    "sources": [
     "elevance-health-ant"
@@ -4824,6 +4825,7 @@
    "first_seen": "2026-12-04T10:15+00:00",
    "key": "workday:tsys:r0078196",
    "location": "2 Locations",
+   "missed": 1,
    "posted": "Posted Yesterday",
    "sources": [
     "global-payments-tsys"
@@ -5219,14 +5221,15 @@
   "accenture-accenturecareers": {
    "company": "Accenture",
    "count": 1204,
-   "failures": 0,
+   "failures": 1,
+   "last_error": "POST https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs failed: HTTP 429",
    "last_ok": "2026-12-31",
    "seeded": true,
    "warned": false
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 83,
+   "count": 79,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5234,7 +5237,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 282,
+   "count": 283,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5258,7 +5261,7 @@
   },
   "bank-of-america-us-emplsv": {
    "company": "Bank of America",
-   "count": 337,
+   "count": 336,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5266,7 +5269,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 949,
+   "count": 953,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5290,7 +5293,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 658,
+   "count": 655,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5298,7 +5301,7 @@
   },
   "cox-enterprises-cox-external-career-site-1": {
    "company": "Cox Enterprises",
-   "count": 40,
+   "count": 39,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5306,7 +5309,7 @@
   },
   "crowdstrike-crowdstrikecareers": {
    "company": "CrowdStrike",
-   "count": 445,
+   "count": 443,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5321,7 +5324,7 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 16,
+   "count": 12,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5337,7 +5340,7 @@
   },
   "equifax-external": {
    "company": "Equifax",
-   "count": 62,
+   "count": 61,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5345,7 +5348,7 @@
   },
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
-   "count": 70,
+   "count": 68,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5353,7 +5356,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 138,
+   "count": 131,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5369,7 +5372,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 928,
+   "count": 930,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5385,7 +5388,7 @@
   },
   "global-payments-tsys": {
    "company": "Global Payments",
-   "count": 101,
+   "count": 102,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5393,7 +5396,7 @@
   },
   "guidehouse-external": {
    "company": "Guidehouse",
-   "count": 626,
+   "count": 624,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5409,7 +5412,7 @@
   },
   "honeywell-honeywell": {
    "company": "Honeywell",
-   "count": 341,
+   "count": 340,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5441,7 +5444,7 @@
   },
   "lexisnexis-risk-solutions-risksolutions": {
    "company": "LexisNexis Risk Solutions",
-   "count": 153,
+   "count": 145,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5465,7 +5468,7 @@
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 387,
+   "count": 383,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5473,7 +5476,7 @@
   },
   "ncr-voyix-ext-us": {
    "company": "NCR Voyix",
-   "count": 163,
+   "count": 162,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5481,7 +5484,7 @@
   },
   "oracle-cx-45001": {
    "company": "Oracle",
-   "count": 762,
+   "count": 764,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5505,7 +5508,7 @@
   },
   "pwc-entry-level-us-entry-level-careers": {
    "company": "PwC entry level",
-   "count": 21,
+   "count": 20,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5529,7 +5532,7 @@
   },
   "salesforce-external-career-site": {
    "company": "Salesforce",
-   "count": 284,
+   "count": 276,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5545,7 +5548,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3291,
+   "count": 3276,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5585,7 +5588,7 @@
   },
   "the-home-depot-careerdepot": {
    "company": "The Home Depot",
-   "count": 267,
+   "count": 266,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5601,7 +5604,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 294,
+   "count": 279,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5609,7 +5612,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 41,
+   "count": 32,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5625,7 +5628,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 297,
+   "count": 293,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
@@ -5633,7 +5636,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 117,
+   "count": 109,
    "failures": 0,
    "last_ok": "2026-12-31",
    "seeded": true,
