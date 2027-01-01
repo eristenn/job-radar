@@ -5220,7 +5220,7 @@
  "sources": {
   "accenture-accenturecareers": {
    "company": "Accenture",
-   "count": 1205,
+   "count": 1203,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5228,7 +5228,7 @@
   },
   "american-express-cx-1": {
    "company": "American Express",
-   "count": 77,
+   "count": 74,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5236,7 +5236,7 @@
   },
   "at-t-attgeneral": {
    "company": "AT&T",
-   "count": 285,
+   "count": 287,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5244,7 +5244,7 @@
   },
   "at-t-college-attcollege": {
    "company": "AT&T college",
-   "count": 5,
+   "count": 6,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5268,7 +5268,7 @@
   },
   "booz-allen-bah-jobs": {
    "company": "Booz Allen",
-   "count": 948,
+   "count": 950,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5292,7 +5292,7 @@
   },
   "cisco-cisco-careers": {
    "company": "Cisco",
-   "count": 657,
+   "count": 658,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5323,7 +5323,7 @@
   },
   "elevance-health-ant": {
    "company": "Elevance Health",
-   "count": 17,
+   "count": 16,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5347,7 +5347,7 @@
   },
   "federal-reserve-system-frs": {
    "company": "Federal Reserve System",
-   "count": 68,
+   "count": 67,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5355,7 +5355,7 @@
   },
   "fiserv-ext": {
    "company": "Fiserv",
-   "count": 127,
+   "count": 122,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5371,7 +5371,7 @@
   },
   "gdit-external-career-site": {
    "company": "GDIT",
-   "count": 937,
+   "count": 940,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5403,7 +5403,7 @@
   },
   "hackedrico-2027-cyber-jobs": {
    "company": "2027 cyber jobs list",
-   "count": 448,
+   "count": 438,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5459,7 +5459,7 @@
   },
   "mastercard-corporatecareers": {
    "company": "Mastercard",
-   "count": 374,
+   "count": 373,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5467,7 +5467,7 @@
   },
   "mckesson-external-careers": {
    "company": "McKesson",
-   "count": 383,
+   "count": 376,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5499,7 +5499,7 @@
   },
   "pultegroup-pgi": {
    "company": "PulteGroup",
-   "count": 5,
+   "count": 4,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5523,7 +5523,7 @@
   },
   "saic-cx": {
    "company": "SAIC",
-   "count": 485,
+   "count": 486,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5547,7 +5547,7 @@
   },
   "simplify-new-grad": {
    "company": "Simplify new-grad list",
-   "count": 3271,
+   "count": 3257,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5595,7 +5595,7 @@
   },
   "truist-careers": {
    "company": "Truist",
-   "count": 151,
+   "count": 153,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5603,7 +5603,7 @@
   },
   "ups-search": {
    "company": "UPS",
-   "count": 279,
+   "count": 277,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5611,7 +5611,7 @@
   },
   "verizon-verizon-careers": {
    "company": "Verizon",
-   "count": 33,
+   "count": 32,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5627,7 +5627,7 @@
   },
   "visa-visa": {
    "company": "Visa",
-   "count": 290,
+   "count": 289,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
@@ -5635,7 +5635,7 @@
   },
   "wells-fargo-wellsfargojobs": {
    "company": "Wells Fargo",
-   "count": 109,
+   "count": 107,
    "failures": 0,
    "last_ok": "2027-01-01",
    "seeded": true,
